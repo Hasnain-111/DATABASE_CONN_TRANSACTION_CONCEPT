@@ -4,7 +4,7 @@ public class TransactionDemo {
 
     private static String URL = "jdbc:mysql://localhost:3306/demo_db";
     private static String USER = "root";
-    private static String PASSWORD = "8513097807hasnain";
+    private static String PASSWORD = "******";
 
     public static void main(String[] args) {
 
